@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"19d59b72b6963463","type":"text","text":"User Entities","x":-580,"y":-400,"width":160,"height":80},
+		{"id":"abb5bde114da9c88","type":"text","text":"1. User name :\n2. Hashed password :\n3. Tickits List(no. of tickits booked)\n4. User Id :","x":-580,"y":-200,"width":360,"height":180},
+		{"id":"0f42411a6bf6f1d5","type":"text","text":"Tickit Entities","x":200,"y":-400,"width":220,"height":80},
+		{"id":"de3e8865849c09a0","type":"text","text":"1. Tickit ID: (String)\n2. User Id: (String)\n3. Source:(String)\n4. Destination : (String)\n5. Date and time of travel : (Feild obj)\n6. Train name : (Class)","x":104,"y":-200,"width":516,"height":180},
+		{"id":"6eeea948d56e285a","type":"text","text":"LOW LEVEL SYSTEM DESIGN FOR IRCTC ","x":-147,"y":-558,"width":407,"height":60},
+		{"id":"2e695a795e581240","type":"text","text":"Train Entities","x":688,"y":-378,"width":250,"height":60},
+		{"id":"59aba83439594564","type":"text","text":"1. Trin Id :(String)\n2. Train no. : (String)\n3. Train depart time: (Date time obj)\n4. Train Arrival Time:  (Date time obj)\n5. Seats booked or un booked : (Matrix form)","x":0,"y":40,"width":620,"height":200}
+	],
+	"edges":[
+		{"id":"931581a99067c18e","fromNode":"6eeea948d56e285a","fromSide":"bottom","toNode":"19d59b72b6963463","toSide":"top"},
+		{"id":"1ffa77919dfee6b3","fromNode":"6eeea948d56e285a","fromSide":"bottom","toNode":"0f42411a6bf6f1d5","toSide":"top"},
+		{"id":"29231e658bea30c0","fromNode":"19d59b72b6963463","fromSide":"bottom","toNode":"abb5bde114da9c88","toSide":"top"},
+		{"id":"7d0dab365a2df974","fromNode":"0f42411a6bf6f1d5","fromSide":"bottom","toNode":"de3e8865849c09a0","toSide":"top"},
+		{"id":"e26747c6186db490","fromNode":"6eeea948d56e285a","fromSide":"right","toNode":"2e695a795e581240","toSide":"left"},
+		{"id":"a80104260328832f","fromNode":"2e695a795e581240","fromSide":"bottom","toNode":"59aba83439594564","toSide":"right"}
+	]
+}

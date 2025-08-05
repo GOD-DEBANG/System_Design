@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"b3453b13181c0aed","x":-220,"y":-391,"width":380,"height":60,"type":"text","text":"Business Logic For IRCTC TICKIT BOOKING "},
+		{"id":"27750e659091e257","x":-394,"y":-179,"width":250,"height":60,"type":"text","text":"Booking Service"},
+		{"id":"af7e8f53651b1c2a","x":-448,"y":6,"width":368,"height":154,"type":"text","text":"1. Log-In user (User ----- user)\n\t2. Sign-Up (User ---user)\n\t3. Fetch booking:\n\t4. Book tickit :(String a, String b)\n\t5. Cancel booking : (User , ----)"},
+		{"id":"f4936a6de79b6e7d","x":-36,"y":-196,"width":250,"height":60,"type":"text","text":"Train service"},
+		{"id":"c0e18cfbfe3bb5c8","x":3,"y":-7,"width":377,"height":127,"type":"text","text":"1. Search trains   :  (String a , String b)\n2. get seats available :  (Train t1)"}
+	],
+	"edges":[
+		{"id":"223ce4ec29336670","fromNode":"27750e659091e257","fromSide":"bottom","toNode":"af7e8f53651b1c2a","toSide":"top"},
+		{"id":"d414e7a22c20023b","fromNode":"f4936a6de79b6e7d","fromSide":"bottom","toNode":"c0e18cfbfe3bb5c8","toSide":"top"},
+		{"id":"0610d9765127d13b","fromNode":"b3453b13181c0aed","fromSide":"left","toNode":"27750e659091e257","toSide":"top"},
+		{"id":"bfb89f83c3bca636","fromNode":"b3453b13181c0aed","fromSide":"right","toNode":"f4936a6de79b6e7d","toSide":"top"}
+	]
+}

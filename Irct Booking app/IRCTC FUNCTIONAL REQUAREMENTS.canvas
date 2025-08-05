@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"12595f22ef796585","x":-219,"y":-360,"width":388,"height":60,"type":"text","text":"IRCTC BOOKING APP (FUNCTION IMPLIMENTATION)"},
+		{"id":"9cc1228950af80a3","x":-433,"y":-187,"width":250,"height":60,"type":"text","text":"LOG-IN & SIGN-UP"},
+		{"id":"2f24c11951d2807c","x":59,"y":-190,"width":441,"height":63,"type":"text","text":"FETCH TRAINS AND SEARCH TRAINS FROM STATION (START) TILL   STATION(DESTINATION)"},
+		{"id":"24b72be087b48a5e","x":-413,"y":0,"width":250,"height":60,"type":"text","text":"SHOW AVAILABLE SEATS"},
+		{"id":"85fb9adf3d891c6c","x":-81,"y":-17,"width":250,"height":60,"type":"text","text":"BOOK SEATS"},
+		{"id":"82c0b671d230d145","x":300,"y":-21,"width":240,"height":60,"type":"text","text":"TICKIT FETCH AND DOWNLOAD"}
+	],
+	"edges":[
+		{"id":"8a9788d0f093012d","fromNode":"12595f22ef796585","fromSide":"bottom","toNode":"9cc1228950af80a3","toSide":"top"},
+		{"id":"3270f494d78747ec","fromNode":"12595f22ef796585","fromSide":"bottom","toNode":"2f24c11951d2807c","toSide":"top"},
+		{"id":"9e71d02394f00a1f","fromNode":"2f24c11951d2807c","fromSide":"bottom","toNode":"24b72be087b48a5e","toSide":"top"},
+		{"id":"c783637cc1c8b96d","fromNode":"24b72be087b48a5e","fromSide":"right","toNode":"85fb9adf3d891c6c","toSide":"left"},
+		{"id":"5a715f5b2c39a078","fromNode":"85fb9adf3d891c6c","fromSide":"right","toNode":"82c0b671d230d145","toSide":"left"},
+		{"id":"a6cdcfb1611bf58e","fromNode":"9cc1228950af80a3","fromSide":"right","toNode":"2f24c11951d2807c","toSide":"left"}
+	]
+}
